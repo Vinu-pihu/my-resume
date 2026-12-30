@@ -33,38 +33,79 @@ section{padding:56px 0 0}h2{font-size:28px;margin-bottom:24px}
 .ico{font-size:28px}
 .job{margin-bottom:16px}.row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.when{color:var(--a);font-size:14px}.card .co{color:var(--text);margin-bottom:8px}
 .card ul.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.chips li{border:1px solid var(--line);border-radius:99px;padding:3px 12px}
-.price{font-size:30px;font-weight:700}.card .price{color:var(--text);margin-bottom:10px}.price small{font-size:14px;color:var(--mute);font-weight:400}
-.hot{border-color:var(--a)}.card .btn{margin-top:18px;width:100%}
 .contact{text-align:center}.contact .btns{justify-content:center}.card .btns .btn{width:auto;margin-top:0}
 footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0;text-align:center;color:var(--mute);font-size:14px}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding:40px 0}.stats{grid-template-columns:1fr}}
-@media print{:root{--bg:#fff;--card:#fff;--line:#ccc;--text:#111;--mute:#333;--a:#0369a1;--b:#0369a1}nav,.btns,.photo,#pricing,footer{display:none}.grad{color:#111;background:none}.hero{display:block;padding:0}section{padding-top:20px}.card{break-inside:avoid;padding:12px}}
+@media print{:root{--bg:#fff;--card:#fff;--line:#ccc;--text:#111;--mute:#333;--a:#0369a1;--b:#0369a1}nav,.btns,.photo,footer{display:none}.grad{color:#111;background:none}.hero{display:block;padding:0}section{padding-top:20px}.card{break-inside:avoid;padding:12px}}
+
+:root{--bg:#0d0b21;--card:#17143a;--line:#34306b;--a:#22d3ee;--b:#f472b6;--c:#fbbf24}
+body{overflow-x:hidden}
+body::before,body::after{content:"";position:fixed;width:45vw;height:45vw;border-radius:50%;filter:blur(110px);opacity:.28;z-index:-1;animation:float 14s ease-in-out infinite alternate}
+body::before{background:#7c3aed;top:-10vw;left:-10vw}body::after{background:#db2777;bottom:-10vw;right:-10vw;animation-delay:-7s}
+@keyframes float{to{transform:translate(8vw,6vw) scale(1.2)}}
+.grad{background:linear-gradient(90deg,var(--a),var(--b),var(--c),var(--a));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
+.btn{background:linear-gradient(90deg,var(--a),var(--b),var(--c),var(--a));background-size:300% 100%;animation:flow 6s linear infinite;transition:transform .2s}.btn:hover{transform:translateY(-3px)}
+@keyframes flow{to{background-position:300% 0}}
+.frame{justify-self:center;width:100%;max-width:340px;padding:5px;border-radius:32px;background:linear-gradient(135deg,var(--a),var(--b),var(--c));animation:bob 5s ease-in-out infinite}
+.frame .photo{display:block;max-width:100%;border:0;border-radius:28px}
+@keyframes bob{50%{transform:translateY(-12px)}}
+.typing{font-size:20px;font-weight:600;margin-bottom:10px}.typing span{color:var(--c);border-right:2px solid var(--c);padding-right:3px}
+h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;margin-top:6px;background:linear-gradient(90deg,var(--a),var(--b))}
+.card{transition:transform .25s,border-color .25s,box-shadow .25s}.card:hover{transform:translateY(-6px);border-color:var(--b);box-shadow:0 14px 32px rgba(244,114,182,.18)}
+.thumb{height:110px;border-radius:12px;margin-bottom:14px;display:grid;place-items:center;font-size:44px;font-weight:800;color:#fff}
+.g0{background:linear-gradient(135deg,#06b6d4,#6366f1)}.g1{background:linear-gradient(135deg,#ec4899,#f97316)}.g2{background:linear-gradient(135deg,#f59e0b,#ef4444)}.g3{background:linear-gradient(135deg,#8b5cf6,#ec4899)}.g4{background:linear-gradient(135deg,#10b981,#06b6d4)}.g5{background:linear-gradient(135deg,#3b82f6,#a855f7)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}.filters button{font:inherit;cursor:pointer;background:none;color:var(--text);border:1px solid var(--line);border-radius:99px;padding:6px 18px}.filters button[aria-pressed="true"]{background:var(--a);border-color:var(--a);color:#0d0b21;font-weight:600}
+[hidden]{display:none!important}
+.js .reveal{opacity:0;translate:0 30px;transition:opacity .7s,translate .7s,transform .25s,box-shadow .25s}.js .reveal.in{opacity:1;translate:0 0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media print{body::before,body::after,.filters,.typing,.thumb,.frame{display:none}.js .reveal{opacity:1;translate:none}:root{--bg:#fff;--card:#fff;--line:#ccc}.grad{color:#111;background:none}}
+.contact h2::after{margin-left:auto;margin-right:auto}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Virendra<span class="grad"> Kumar</span></b><div><a href="#services">Services</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><b>Virendra<span class="grad"> Kumar</span></b><div><a href="#services">Services</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact">Contact</a></div></div></nav>
 <main class="wrap">
 <header class="hero">
 <div>
 <p class="tag">Senior Web Developer &amp; Team Lead · Delhi, India</p>
 <h1>Hello, I'm <span class="grad">Virendra Kumar</span></h1>
+<p class="typing" aria-hidden="true">I build <span id="type">WordPress websites</span></p>
 <p class="lead">I build and fix fast, responsive, SEO-friendly websites with WordPress, WooCommerce, Shopify and PHP, for clients around the world.</p>
 <div class="btns"><a class="btn" href="#contact">Get in touch</a><button class="btn ghost" type="button" onclick="window.print()">Download CV</button></div>
 </div>
-<img class="photo" src="assets/images/virendra_kumar.jpg" alt="Virendra Kumar">
+<div class="frame"><img class="photo" src="assets/images/profile.jpg" alt="Virendra Kumar"></div>
 </header>
 <div class="stats"><div class="card"><strong class="grad">8+</strong><span>Years of experience</span></div><div class="card"><strong class="grad">70+</strong><span>Websites delivered</span></div><div class="card"><strong class="grad">90–96</strong><span>PageSpeed scores</span></div></div>
 <section id="services"><h2>What I Do</h2><div class="grid"><div class="card"><span class="ico" aria-hidden="true">🎨</span><h3>WordPress</h3><p>Custom themes and plugins, Elementor, ACF, redesigns and migrations.</p></div><div class="card"><span class="ico" aria-hidden="true">🛒</span><h3>E-commerce</h3><p>WooCommerce and Shopify stores, checkout and payment gateways.</p></div><div class="card"><span class="ico" aria-hidden="true">💻</span><h3>Web Development</h3><p>PHP, Laravel and JavaScript applications, responsive on every device.</p></div><div class="card"><span class="ico" aria-hidden="true">⚡</span><h3>Speed Optimization</h3><p>Core Web Vitals, caching, CDN and image cleanup.</p></div><div class="card"><span class="ico" aria-hidden="true">🛡️</span><h3>Security & Care</h3><p>Bug fixing, malware removal, backups and maintenance.</p></div><div class="card"><span class="ico" aria-hidden="true">📈</span><h3>SEO & Marketing</h3><p>On-page SEO, PPC and digital marketing for business growth.</p></div></div></section>
 <section id="experience"><h2>Experience</h2><article class="job card"><div class="row"><h3>Senior Web Developer / Team Lead</h3><span class="when"></span></div><p class="co">Adventures Overland Pvt. Ltd.</p><ul><li>WordPress development and team leadership</li></ul></article><article class="job card"><div class="row"><h3>Senior Web Developer</h3><span class="when">From Jan 2022</span></div><p class="co">iCEA Group International</p><ul><li>Gathered requirements and defined website goals and timelines</li><li>Assigned tasks, mentored junior developers and reviewed performance</li><li>Wrote application code and worked with designers on user experience</li><li>Maintained documentation for users</li></ul></article><article class="job card"><div class="row"><h3>Senior Web Developer</h3><span class="when">Dec 2020 – Jan 2022</span></div><p class="co">HL Global Marketing Pvt. Ltd.</p><ul><li>Gathered requirements and defined website goals and timelines</li><li>Assigned tasks, mentored junior developers and reviewed performance</li><li>Wrote application code and worked with designers on user experience</li><li>Maintained documentation for users</li></ul></article><article class="job card"><div class="row"><h3>Web Developer</h3><span class="when">Jul 2020 – Dec 2020</span></div><p class="co">SEO Tech Experts Pvt. Ltd.</p><ul><li>Planned project objectives, design and build schedules</li><li>Chose methods and tools, and solved system issues</li><li>Worked with senior developers on large and priority projects</li></ul></article><article class="job card"><div class="row"><h3>Web Developer</h3><span class="when">Nov 2019 – Jul 2020</span></div><p class="co">Codices Technologies LLP</p><ul><li>Planned project objectives, design and build schedules</li><li>Chose methods and tools, and solved system issues</li><li>Worked with senior developers on large and priority projects</li></ul></article></section>
 <section id="skills"><h2>Skills</h2><div class="grid"><div class="card"><h3>Languages</h3><ul class="chips"><li>PHP</li><li>JavaScript</li><li>Java</li><li>HTML5</li><li>CSS3</li></ul></div><div class="card"><h3>Platforms & Frameworks</h3><ul class="chips"><li>WordPress</li><li>WooCommerce</li><li>Shopify</li><li>Laravel</li><li>Bootstrap</li><li>jQuery</li><li>Elementor</li></ul></div><div class="card"><h3>Tools</h3><ul class="chips"><li>MySQL</li><li>Git</li><li>REST API</li><li>cPanel</li><li>Figma</li><li>Zoho CRM</li><li>HubSpot</li></ul></div><div class="card"><h3>Marketing</h3><ul class="chips"><li>SEO</li><li>PPC</li><li>Digital Marketing</li><li>Business Strategy</li></ul></div></div></section>
 <section><h2>Education</h2><div class="grid"><div class="card"><h3>B.Tech, Computer Science</h3><p>Dr. A.P.J. Abdul Kalam Technical University, Lucknow</p></div><div class="card"><h3>Diploma in Computer Applications</h3><p>Azamgarh University · 2013</p></div></div></section>
-<section id="work"><h2>Selected Work</h2><div class="grid"><div class="card"><h3>Adventure Travel Website</h3><p>Fully customized WordPress</p></div><div class="card"><h3>Blossom Hampers, Australia</h3><p>Shopify gift hamper store</p></div><div class="card"><h3>Erskine Construction Group, DFW</h3><p>Construction company website</p></div><div class="card"><h3>Hit Back Law, Laredo TX</h3><p>Personal injury law firm website</p></div><div class="card"><h3>Grace Under Fire, Texas</h3><p>Fire safety compliance website</p></div><div class="card"><h3>Evergreen Power UK</h3><p>Custom WordPress website</p></div></div></section>
-<section id="pricing"><h2>Website Plans</h2><div class="grid"><div class="card"><h3>Basic</h3><p class="price">₹11,999<small> / year</small></p><ul><li>5 pages (2 dynamic)</li><li>Free domain and hosting</li><li>Responsive layout and SEO</li><li>Social links and WhatsApp</li><li>Gmail account</li><li>Ready in 1 week</li><li>24/7 support</li></ul><a class="btn" href="mailto:virendragautam760@gmail.com?subject=Basic%20website%20plan">Choose Basic</a></div><div class="card hot"><h3>Standard</h3><p class="price">₹14,999<small> / year</small></p><ul><li>8 pages (3 dynamic)</li><li>Free domain and hosting</li><li>Responsive layout and SEO</li><li>Social links and WhatsApp</li><li>Professional email</li><li>Ready in 10 days</li><li>24/7 support</li></ul><a class="btn" href="mailto:virendragautam760@gmail.com?subject=Standard%20website%20plan">Choose Standard</a></div><div class="card"><h3>Premium</h3><p class="price">₹24,999<small> / year</small></p><ul><li>11 pages (5 dynamic)</li><li>Free domain and hosting</li><li>Responsive layout and SEO</li><li>Admin panel</li><li>Content management</li><li>Unlimited space</li><li>Ready in 15 days</li><li>24/7 support</li></ul><a class="btn" href="mailto:virendragautam760@gmail.com?subject=Premium%20website%20plan">Choose Premium</a></div></div></section>
+<section id="work"><h2>Portfolio</h2><div class="filters"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="wp" aria-pressed="false">WordPress</button><button type="button" data-f="shop" aria-pressed="false">Shopify</button></div><div class="grid"><div class="card proj" data-type="wp"><div class="thumb g0" aria-hidden="true">A</div><h3>Adventure Travel Website</h3><p>Fully customized WordPress</p></div><div class="card proj" data-type="shop"><div class="thumb g1" aria-hidden="true">B</div><h3>Blossom Hampers, Australia</h3><p>Shopify gift hamper store</p></div><div class="card proj" data-type="wp"><div class="thumb g2" aria-hidden="true">E</div><h3>Erskine Construction Group, DFW</h3><p>Construction company website</p></div><div class="card proj" data-type="wp"><div class="thumb g3" aria-hidden="true">H</div><h3>Hit Back Law, Laredo TX</h3><p>Personal injury law firm website</p></div><div class="card proj" data-type="wp"><div class="thumb g4" aria-hidden="true">G</div><h3>Grace Under Fire, Texas</h3><p>Fire safety compliance website</p></div><div class="card proj" data-type="wp"><div class="thumb g5" aria-hidden="true">I</div><h3>Isaiah Brown, Houston TX</h3><p>Mortgage loan officer website</p></div><div class="card proj" data-type="wp"><div class="thumb g0" aria-hidden="true">E</div><h3>Evergreen Power UK</h3><p>Custom WordPress website</p></div><div class="card proj" data-type="wp"><div class="thumb g1" aria-hidden="true">C</div><h3>Compare Quotes Guru</h3><p>Dynamic WordPress website</p></div><div class="card proj" data-type="wp"><div class="thumb g2" aria-hidden="true">H</div><h3>Home Insulation Contractors</h3><p>Professional business website</p></div><div class="card proj" data-type="wp"><div class="thumb g3" aria-hidden="true">E</div><h3>Engraved Products</h3><p>Engraving and corporate gifting website</p></div><div class="card proj" data-type="wp"><div class="thumb g4" aria-hidden="true">S</div><h3>SwitchSwitch</h3><p>Custom WordPress website</p></div><div class="card proj" data-type="wp"><div class="thumb g5" aria-hidden="true">D</div><h3>Dynamica Promotions</h3><p>Custom WordPress website</p></div></div></section>
 <section id="contact" class="contact"><div class="card"><h2>Let's work together</h2><p>Send me your site link and what you need, and I'll reply with a clear plan.</p>
 <p><a href="mailto:virendragautam760@gmail.com">virendragautam760@gmail.com</a> · <a href="tel:+917607602106">+91 760 760 2106</a></p>
 <div class="btns"><a class="btn" href="mailto:virendragautam760@gmail.com">Email me</a><a class="btn ghost" href="https://www.linkedin.com/in/virendra-gautam760">LinkedIn</a><a class="btn ghost" href="https://github.com/Vinu-pihu">GitHub</a><a class="btn ghost" href="https://www.instagram.com/mr._ivirendra">Instagram</a></div></div></section>
 </main>
 <footer>© <span id="y">2026</span> Virendra Kumar</footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<script>
+(function(){
+var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!still&&'IntersectionObserver' in window){
+document.documentElement.classList.add('js');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.card,h2').forEach(function(el){el.classList.add('reveal');io.observe(el)});
+}
+document.querySelectorAll('.filters button').forEach(function(b){b.onclick=function(){
+document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+document.querySelectorAll('.proj').forEach(function(p){p.hidden=b.dataset.f!=='all'&&p.dataset.type!==b.dataset.f;p.classList.add('in')});
+}});
+if(!still){
+var words=['WordPress websites','Shopify stores','WooCommerce shops','PHP web apps'],w=0,i=words[0].length,d=-1,el=document.getElementById('type');
+(function tick(){i+=d;el.textContent=words[w].slice(0,i);var t=d<0?45:90;
+if(i===0){d=1;w=(w+1)%words.length}else if(i===words[w].length){d=-1;t=1600}
+setTimeout(tick,t)})();
+}
+})();
+</script>
 </body>
 </html>
